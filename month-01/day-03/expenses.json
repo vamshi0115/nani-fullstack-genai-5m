@@ -1,0 +1,17 @@
+[
+    {
+        "item": "rice",
+        "category": "Food",
+        "amount": 1000.0
+    },
+    {
+        "item": "bus",
+        "category": "Travel",
+        "amount": 6000.0
+    },
+    {
+        "item": "python",
+        "category": "Study",
+        "amount": 35000.0
+    }
+]
